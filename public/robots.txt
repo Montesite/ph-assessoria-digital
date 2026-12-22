@@ -12,3 +12,5 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://assessoriacontabilph.com.br/sitemap.xml
